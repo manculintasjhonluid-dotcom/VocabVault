@@ -1,15 +1,163 @@
-:root{--bg:#F5F2E9;--ink:#25241F;--soft:#77736C;--sage:#8A9276;--clay:#B66D4D;--card:#FFFEFA;--line:#DED9CD}
-*{box-sizing:border-box}body{margin:0 auto;max-width:860px;padding:24px;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif}
-h1,h2,h3,.brand,.word{font-family:Georgia,serif;font-weight:400;line-height:1.25}h1{font-size:2.2rem;margin:32px 0 16px}h2{margin-top:40px}
-a{color:inherit}header{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;align-items:end;border-bottom:3px double var(--line);padding-bottom:12px}
-.brand{font-size:1.7rem;text-decoration:none}.brand small{display:block;font:13px system-ui;color:var(--soft)}
-nav{display:flex;flex-wrap:wrap;gap:16px}nav a{text-decoration:none}nav a[aria-current]{border-bottom:2px solid var(--clay)}
-button,.btn,input,select,textarea{font:inherit;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:4px;padding:8px 14px}
-button,.btn{cursor:pointer;text-decoration:none;display:inline-block}.main{background:var(--ink);color:var(--card)}
-:focus-visible{outline:3px solid var(--sage);outline-offset:2px}
-label{display:block;margin:12px 0}label input,label select,label textarea{display:block;width:100%}
-.row{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:14px 0}
-.entry{border-bottom:1px solid var(--line);padding:14px 0;overflow-wrap:anywhere}.word{font-size:1.4rem}.soft{color:var(--soft)}
-.card{background:var(--card);border:1px solid var(--line);border-left:4px double var(--clay);padding:32px;min-height:220px;overflow-wrap:anywhere}
-.stats{display:flex;flex-wrap:wrap;gap:32px}.stats b{display:block;font:2rem Georgia,serif}
-progress{width:100%;accent-color:var(--sage)}#msg{color:var(--clay)}
+:root {
+  --bg: #FBEBDA;
+  --ink: #3D3029;
+  --soft: #92745B;
+  --sage: #C092AD;
+  --clay: #92745B;
+  --pink: #F8BED7;
+  --card: #FFFAF5;
+  --line: #E8D5D0;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0 auto;
+  max-width: 860px;
+  padding: 24px;
+  background: var(--bg);
+  color: var(--ink);
+  font: 16px/1.6 Inter, system-ui, sans-serif;
+}
+
+h1, h2, h3, .brand, .word {
+  font-family: Georgia, serif;
+  font-weight: 400;
+  line-height: 1.25;
+}
+
+h1 {
+  font-size: 2.2rem;
+  margin: 32px 0 16px;
+}
+
+h2 {
+  margin-top: 40px;
+}
+
+a {
+  color: inherit;
+}
+
+header {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  justify-content: space-between;
+  align-items: end;
+  border-bottom: 3px double var(--line);
+  padding-bottom: 12px;
+}
+
+.brand {
+  font-size: 1.7rem;
+  text-decoration: none;
+}
+
+.brand small {
+  display: block;
+  font: 13px system-ui;
+  color: var(--soft);
+}
+
+nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+nav a {
+  text-decoration: none;
+}
+
+nav a[aria-current] {
+  border-bottom: 2px solid var(--pink);
+}
+
+button, .btn, input, select, textarea {
+  font: inherit;
+  color: var(--ink);
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 4px;
+  padding: 8px 14px;
+}
+
+button, .btn {
+  cursor: pointer;
+  text-decoration: none;
+  display: inline-block;
+}
+
+.main {
+  background: var(--ink);
+  color: var(--card);
+}
+
+:focus-visible {
+  outline: 3px solid var(--sage);
+  outline-offset: 2px;
+}
+
+label {
+  display: block;
+  margin: 12px 0;
+}
+
+label input, label select, label textarea {
+  display: block;
+  width: 100%;
+}
+
+.row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  align-items: center;
+  margin: 14px 0;
+}
+
+.entry {
+  border-bottom: 1px solid var(--line);
+  padding: 14px 0;
+  overflow-wrap: anywhere;
+}
+
+.word {
+  font-size: 1.4rem;
+}
+
+.soft {
+  color: var(--soft);
+}
+
+.card {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-left: 4px double var(--sage);
+  padding: 32px;
+  min-height: 220px;
+  overflow-wrap: anywhere;
+}
+
+.stats {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 32px;
+}
+
+.stats b {
+  display: block;
+  font: 2rem Georgia, serif;
+}
+
+progress {
+  width: 100%;
+  accent-color: var(--sage);
+}
+
+#msg {
+  color: var(--clay);
+}
